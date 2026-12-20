@@ -17,6 +17,15 @@ Hyvää uutta vuotta 2026!
 
 # todo
 
+## metallityökurssi
+
+- hitsattu 6mm betonirauta / harjateräs
+  - kanaverkko
+  - betoni ja kangas
+- kynttiläjalka
+- talonumero
+- moottoripyörän peilin kierteet - ei onnistunut (sovitekappaleella voisi onnistua. Kulunut "naaras"-puoli )
+
 ## vappu 2026
 
 - tiktok vesiputkesta ilmapallotorvi. Pätkä putkea ilmapalloon. Teikka kiinni isompaan putkeen - tööt
